@@ -1,14 +1,14 @@
 RESEARCH QUESTION
 
-How effectively can unsupervised machine-learning methods detect spatial-temporal anomalies in public transport GPS trajectories, and how can these anomalies support operational risk identification in urban transport systems?
+What is the potential of the use of unsupervised machine-learning algorithm to detect spatial-temporal anomalies in GPS trajectories of public transport and how can these anomalies be used for the identification of operational risks in urban transport systems?
 
 Research aim
 
-To develop and evaluate an automated anomaly-detection approach using unsupervised machine-learning methods on historical Klaipėda public transport GPS data, and to examine how the detected irregularities can support operational risk identification.
+To design and test an automated anomaly detection solution based on unsupervised machine learning algorithms on historical GPS data of public transport in Klaipėda city and investigate its applicability for operational risk detection
 
 Research objectives
-1. Analyse existing research on spatial-temporal anomaly detection, unsupervised machine learning and threat intelligence in urban transport.
-2. Examine and preprocess historical Klaipėda public transport GPS data to reconstruct trajectories and extract relevant movement features.
-3. Implement automated anomaly-detection methods, focusing on Isolation Forest and DBSCAN.
-4. Evaluate and compare the methods in terms of anomaly-detection performance, computational efficiency and suitability for transport telemetry.
-5. Analyse detected anomalies and assess their potential usefulness for operational risk identification.
+1. Review the scientific publications related to spatial-temporal anomaly detection and public transportation GPS. 
+2. Analyze and preprocess the chosen data set to make up trajectories and get information from the movement. 
+3. Explore and explain why we choose Isolation Forest and DBSCAN. 
+4. Do some preliminary trials and develop a plan for comparing the methods chosen. 
+5. Discuss possible implications of any irregularities identified in the transport monitoring and operational risk identification.
