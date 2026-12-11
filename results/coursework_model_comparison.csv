@@ -1,0 +1,3 @@
+model,parameter,test_segments,real_flags,injected_anomalies,precision,recall,f1_score,training_seconds,prediction_seconds
+Isolation Forest,0.02000,1159,79,58,0.3607,0.7586,0.4889,0.3915,0.0343
+DBSCAN,0.68658,1159,122,58,0.3314,1.0000,0.4979,0.0760,0.0051
